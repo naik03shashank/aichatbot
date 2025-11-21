@@ -1,0 +1,70 @@
+MEDICAL SPECIALIZATION KNOWLEDGE BASE
+========================================
+
+This document maps common medical symptoms, conditions, and problems to appropriate medical specializations.
+
+CARDIOLOGY
+- Heart problems, chest pain, heart palpitations, irregular heartbeat
+- High blood pressure, hypertension
+- Heart disease, heart attack symptoms
+- Shortness of breath related to heart
+- Cardiac arrhythmias, heart murmurs
+- Coronary artery disease
+- Heart failure symptoms
+
+NEUROLOGY
+- Headaches, migraines, severe headaches
+- Seizures, epilepsy
+- Dizziness, vertigo
+- Memory problems, dementia
+- Stroke symptoms, numbness, weakness
+- Parkinson's disease, tremors
+- Multiple sclerosis
+- Nerve pain, neuropathy
+- Brain disorders, neurological conditions
+
+DERMATOLOGY
+- Skin rashes, skin irritation
+- Acne, pimples, skin blemishes
+- Eczema, psoriasis
+- Skin infections, fungal infections
+- Moles, skin growths
+- Hair loss, alopecia
+- Nail problems
+- Skin allergies, hives
+- Burns, wounds on skin
+- Skin cancer concerns
+
+ORTHOPEDICS
+- Joint pain, arthritis
+- Back pain, spine problems
+- Bone fractures, broken bones
+- Sports injuries
+- Knee pain, hip pain, shoulder pain
+- Muscle pain, muscle injuries
+- Tendonitis, bursitis
+- Osteoporosis
+- Joint replacement concerns
+- Ligament tears, sprains
+
+GENERAL MEDICINE / PRIMARY CARE
+- Fever, cold, flu symptoms
+- General health checkup
+- Vaccinations
+- Routine physical exams
+- Minor injuries
+- Digestive issues (if not severe)
+- General wellness
+
+EMERGENCY CONDITIONS
+- Severe chest pain (may be cardiac or other)
+- Difficulty breathing
+- Severe injuries
+- Loss of consciousness
+- Severe allergic reactions
+- Stroke symptoms (sudden onset)
+
+Note: This is a simplified mapping. In real medical practice, some conditions may require multiple specialists or primary care evaluation first.
+
+
+
